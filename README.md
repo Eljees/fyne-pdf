@@ -3,6 +3,8 @@
 [![CI](https://github.com/timzifer/fyne-pdf/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne-pdf/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/timzifer/fyne-pdf/badges/coverage.json)](https://github.com/timzifer/fyne-pdf/actions/workflows/ci.yml?query=branch%3Amain)
 [![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne-pdf.svg)](https://pkg.go.dev/github.com/timzifer/fyne-pdf)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne-pdf?sort=semver)](https://github.com/timzifer/fyne-pdf/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne-pdf)](go.mod)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A PDF viewer widget for [Fyne](https://fyne.io), written in pure Go.
